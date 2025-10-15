@@ -5,11 +5,7 @@ verse_3.txt
 verse_4.txt
 verse_5.txt
 chorus_2.txt
-
-Oh, I'm done hidin', now I'm shining like I'm born to be
-Oh, our time, no fears, no lies
-That's who we're born to be
-
+verse_6.txt
 You know we're gonna be, gonna be golden
 We're gonna be, gonna be
 Born to be, born to be glowin'
