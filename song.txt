@@ -4,6 +4,5 @@ chorus_1.txt
 verse_3.txt
 verse_4.txt
 verse_5.txt
-chorus_2.txt
 verse_6.txt
 verse_7.txt
