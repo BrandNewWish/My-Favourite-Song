@@ -1,0 +1,215 @@
+commit 2d8fbb581c15ffd492e79306928f393701fbf5d0
+Author: Anya <Anya@gmai.com>
+Date:   Wed Oct 15 16:06:23 2025 +0200
+
+    create a history file
+
+commit e90d709b3b118876a3746b547515f3d277098a2d
+Author: Anya <Anya@gmai.com>
+Date:   Wed Oct 15 15:58:17 2025 +0200
+
+    replaced with better name
+
+commit 9523fbdd987b808b54ac6f7a3b4ba132b991937f
+Author: Anya <Anya@gmai.com>
+Date:   Wed Oct 15 15:57:34 2025 +0200
+
+    new name
+
+commit 7c9479c6b7783c20c338ca6b091e0bdba4085ec2
+Author: Anya <Anya@gmai.com>
+Date:   Wed Oct 15 15:45:19 2025 +0200
+
+    deleted duplicated chorus
+
+commit 698209c81bd075a9de0ef5c0600756d8299ef049
+Author: Anya <Anya@gmai.com>
+Date:   Wed Oct 15 15:44:26 2025 +0200
+
+    deleted duplicate file
+
+commit 22cccec7addf19b115f026fca629c6e0f9b02e47
+Author: Anya <Anya@gmai.com>
+Date:   Wed Oct 15 15:31:18 2025 +0200
+
+    reverted back to original
+
+commit 604559b7a9f19f369232f3ef9ac3127501617ced
+Author: Anya <Anya@gmai.com>
+Date:   Wed Oct 15 15:12:56 2025 +0200
+
+    removed one line
+
+commit e195b16a1751592850af9564cfcc5bc9e6ec279d
+Author: Anya <Anya@gmai.com>
+Date:   Wed Oct 15 15:09:43 2025 +0200
+
+    replaced last verse with file name
+
+commit f0a86ec01fad729ba3d8bc43f1bc2a17286dacb3
+Author: Anya <Anya@gmai.com>
+Date:   Wed Oct 15 15:08:52 2025 +0200
+
+    moved last verse to separate file
+
+commit f3d7d6b275554a17942967226758c5f151b9acb7
+Author: Anya <Anya@gmai.com>
+Date:   Wed Oct 15 15:08:02 2025 +0200
+
+    added last verse
+
+commit 82acf10a0fdcfcc39c212e49ad16cf2e92355ecc
+Author: Anya <Anya@gmai.com>
+Date:   Wed Oct 15 15:06:19 2025 +0200
+
+    replaced verse six and empty space with file name
+
+commit dd85642690c0d0d9430823962acc58f19fcf50cd
+Author: Anya <Anya@gmai.com>
+Date:   Wed Oct 15 15:04:58 2025 +0200
+
+    added verse six
+
+commit a05f52b797c91bf103693e4062ac68c705f0b697
+Author: Anya <Anya@gmai.com>
+Date:   Wed Oct 15 15:03:36 2025 +0200
+
+    added verse six
+
+commit d307d36d6b516b9bb4f422df9f3aef9748743733
+Author: Anya <Anya@gmai.com>
+Date:   Wed Oct 15 15:02:35 2025 +0200
+
+    replaced chorus two and empty space with file name
+
+commit 67a8c2ae0d8c2fd5b1fb4b19e7c1ffa517d9de69
+Author: Anya <Anya@gmai.com>
+Date:   Wed Oct 15 15:01:28 2025 +0200
+
+    moved chorus two to a separate file
+
+commit 44eb30f7ece1e790970b64d6196f1419edf6187a
+Author: Anya <Anya@gmai.com>
+Date:   Wed Oct 15 15:00:13 2025 +0200
+
+    added chorus two
+
+commit fc226d224baf642f313a4872281e8ceb416c08ec
+Author: Anya <Anya@gmai.com>
+Date:   Wed Oct 15 14:50:46 2025 +0200
+
+    replaced verse five and empty space with file name
+
+commit a3c201a2a5c7c7ba0b99ae14dcb4238948151c6f
+Author: Anya <Anya@gmai.com>
+Date:   Wed Oct 15 14:49:36 2025 +0200
+
+    moved verse five to a separate file
+
+commit 94a9697fb8731b79c9b6a9ca4145cde29d2cecd1
+Author: Anya <Anya@gmai.com>
+Date:   Wed Oct 15 14:48:48 2025 +0200
+
+    added verse five
+
+commit 55b07ae3d801bea1a5038078f92133df8da3571c
+Author: Anya <Anya@gmai.com>
+Date:   Wed Oct 15 14:47:31 2025 +0200
+
+    replaced verse and empty line with file name
+
+commit 7af382b9468b13755944f9fdfc16e73401008c50
+Author: Anya <Anya@gmai.com>
+Date:   Wed Oct 15 14:45:42 2025 +0200
+
+    moved verse four to a separate file
+
+commit 660f32de3817d113144aeb3c88b27e84d2c71de6
+Author: Anya <Anya@gmai.com>
+Date:   Wed Oct 15 14:44:41 2025 +0200
+
+    added new verse
+
+commit 6b7adf34dc7e65ad2057e3c649caa977abfa5225
+Author: Anya <Anya@gmai.com>
+Date:   Wed Oct 15 14:42:47 2025 +0200
+
+    replaced verse three with file name
+
+commit 38fed2ec0fa16a6c66ea6e7d51b317e29b8859a2
+Author: Anya <Anya@gmai.com>
+Date:   Wed Oct 15 14:41:42 2025 +0200
+
+    moved verse three to separate file
+
+commit 3796250b79a8a261ba42b86c37e92c980d4c4674
+Author: Anya <Anya@gmai.com>
+Date:   Wed Oct 15 14:40:23 2025 +0200
+
+    added new verse
+
+commit 4b4c7a7dde8d5991a6777549f466d604293c5aa3
+Author: Anya <Anya@gmai.com>
+Date:   Wed Oct 15 14:38:29 2025 +0200
+
+    replaced chorus with file name
+
+commit 69fc8e2b19d2bb6c7cdc09b76e3547f5a91b53f1
+Author: Anya <Anya@gmai.com>
+Date:   Wed Oct 15 14:37:42 2025 +0200
+
+    move chorus to separate file
+
+commit 1586e4e32f9cee634955b0564fefd9be2e089a60
+Author: Anya <Anya@gmai.com>
+Date:   Wed Oct 15 14:36:00 2025 +0200
+
+    added chorus file
+
+commit 93fa79d47a717b330c1f0684ecb7ba52d8d7e0ed
+Author: Anya <Anya@gmai.com>
+Date:   Wed Oct 15 14:26:07 2025 +0200
+
+    replaced verse two with file name
+
+commit 69dbaf7ea42e6a98453ebaf9b2fed771e149df6b
+Author: Anya <Anya@gmai.com>
+Date:   Wed Oct 15 14:25:12 2025 +0200
+
+    moved verse two to a separate file
+
+commit 23ed3b62fbf96a8b1fa8baca5ded12a5550474de
+Author: Anya <Anya@gmai.com>
+Date:   Wed Oct 15 14:23:47 2025 +0200
+
+    added verse 2 file
+
+commit cee525b1644a6e525e2acac62289ee3a5f618d27
+Author: Anya <Anya@gmai.com>
+Date:   Wed Oct 15 14:18:20 2025 +0200
+
+    replace verse one with file name
+
+commit 52f58ad824a24e3350754ccd0715259b3e919737
+Author: Anya <Anya@gmai.com>
+Date:   Wed Oct 15 14:17:11 2025 +0200
+
+    move verse one to a separate file
+
+commit 0998ce485beb6433d7b9583f2cc68d32c91bab3a
+Author: Anya <Anya@gmai.com>
+Date:   Wed Oct 15 14:15:07 2025 +0200
+
+    verse 1 added
+
+commit db7e81189a292f939a36f99e4b1239b4cd219615
+Author: Anya <Anya@gmai.com>
+Date:   Wed Oct 15 14:10:36 2025 +0200
+
+    added text
+
+commit 0bf42387d92d2e7e67fd419fc67c29ebc327bdcc
+Author: Anya <Anya@gmai.com>
+Date:   Wed Oct 15 14:05:13 2025 +0200
+
+    first commit
