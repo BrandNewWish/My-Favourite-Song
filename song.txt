@@ -4,13 +4,7 @@ chorus_1.txt
 verse_3.txt
 verse_4.txt
 verse_5.txt
-
-We're goin' up, up, up, it's our moment
-You know together we're glowing
-Gonna be, gonna be golden
-Oh, up, up, up, with our voices
-영원히 깨질 수 없는
-Gonna be, gonna be golden
+chorus_2.txt
 
 Oh, I'm done hidin', now I'm shining like I'm born to be
 Oh, our time, no fears, no lies
