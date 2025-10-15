@@ -1,6 +1,6 @@
 verse_1.txt
 verse_2.txt
-chorus_1.txt
+chorus.txt
 verse_3.txt
 verse_4.txt
 verse_5.txt
