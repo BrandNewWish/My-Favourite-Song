@@ -1,10 +1,7 @@
 verse_1.txt
 verse_2.txt
 chorus_1.txt
-
-Oh, I'm done hidin', now I'm shinin' like I'm born to be
-Oh, our time, no fears, no lies
-That's who we're born to be
+verse_3.txt
 
 Waited so long to break these walls down
 To wake up and feel like me
