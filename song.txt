@@ -3,9 +3,7 @@ verse_2.txt
 chorus_1.txt
 verse_3.txt
 verse_4.txt
-
-No more hiding, I'll be shining like I'm born to be
-'Cause we are hunters, voices strong, and I know I'll believe
+verse_5.txt
 
 We're goin' up, up, up, it's our moment
 You know together we're glowing
