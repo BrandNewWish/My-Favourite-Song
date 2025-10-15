@@ -1,7 +1,5 @@
 verse_1.txt
-
-I'm done hidin', now I'm shinin' like I'm born to be
-We dreamin' hard, we came so far, now I'll believe
+verse_2.txt
 
 We're goin' up, up, up, it's our moment
 You know together we're glowing
